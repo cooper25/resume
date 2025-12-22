@@ -4,7 +4,7 @@
 module.exports = {
   siteMetadata: {
     title: `Resume`,
-    siteUrl: `https://www.yourdomain.tld`,
+    siteUrl: `tsoris.com`,
   },
   plugins: [],
 }
